@@ -1,0 +1,6 @@
+# Ignore Docker related files
+Dockerfile
+.dockerignore
+.git
+.gitignore
+README.md
